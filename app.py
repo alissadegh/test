@@ -310,3 +310,5 @@ secod = 11
 print(first + secod)  #در این حالت ارور میده چون یکی از وریبل ها استرینگ و دیگری اینتیجر است
 
 print(int(first) + secod)
+
+print
